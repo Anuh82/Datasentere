@@ -10,8 +10,8 @@ Dette repoet inneholder en forskningsdatabase over alle etablerte datasentre og 
 - `verktoy/velg_bolk.py`, `verktoy/oppdater_status.py` – hjelpeskript.
 
 ## Slik går en kjøring
-1. `python3 verktoy/velg_bolk.py 28` → skriver `bolk_aktuell.json`.
-2. Gå gjennom sakene i `bolk_aktuell.json` selv, én for én (ikke deleger til underagenter: søkekvoten er felles). Budsjett ca. 150 nettsøk totalt.
+1. `python3 verktoy/velg_bolk.py` → skriver `bolk_aktuell.json` (bolken er tilpasset et budsjett på ca. 140 søk).
+2. Gå gjennom sakene i `bolk_aktuell.json` selv, én for én (ikke deleger til underagenter: søkekvoten er felles). Budsjett ca. 140–150 nettsøk totalt.
    - `gjennomgang: full`: 3–6 søk. `lett`: 1–2 søk.
    - Søk på norsk med navn, sted, kommune og aktør. Bruk kommunens egne sider (møtebøker, planinnsyn), lokalaviser (ingresser), NVE, Statsforvalteren, regjeringen.no.
    - eInnsyn.no og arealplaner.no blokkerer automatisk henting – ikke bruk tid på dem.

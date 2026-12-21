@@ -4,6 +4,7 @@ Database over alle etablerte datasentre og alle lanserte datasenterplaner i Norg
 
 - `Datasenterutbygginger_Norge_vNN.xlsx` – arbeidsboka. Arket `avgjørelser_vNN` samler saker som venter på avgjørelse; arket `prosjekter` er hoveddataene.
 - `INSTRUKS.md` – kodeskjema og arbeidsgang for den ukentlige automatiske gjennomgangen.
+- `OPPDAGELSE.md` – arbeidsgang for det månedlige søket etter nye saker.
 - `sjekkstatus.csv` – når hver sak sist ble søkt på.
 - `forslag/` – endringsforslag fra hver gjennomgang. Forslagene innarbeides manuelt i en ny versjon av arbeidsboka.
 - `verktoy/` – skript som velger neste bolk og oppdaterer sjekkstatus.
