@@ -1,0 +1,430 @@
+[
+ {
+  "id": "D07",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-11-10: Statsforvalteren i Agder ga klagerne medhold og opphevet Sirdal kommunes vedtak (2024-10-31) om endring av detaljregulering for Ertsmyra; ny behandling krever ordinær planprosess med KU",
+    "kilde_url": "https://www.statsforvalteren.no/nb/agder/nyheter/2026/11/opphever-vedtak-om-datasenter-pa-ertsmyra/",
+    "kilde_dato": "2026-11-10",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Opphevelsen står i merknad, men mangler som datert formelt steg."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "GreenScale sier selskapet fortsatt vil gjennomføre prosjektet og følge de nødvendige prosessene; kommunen må avgjøre om ny plan skal fremmes (BeBeez, med feil tittel om «miljøtillatelse»).",
+    "kilde_url": "https://bebeez.eu/2026/12/07/norwegian-state-administrator-voids-environmental-permit-for-greenscales-e2-4bn-tonstad-data-center/",
+    "kilde_dato": "2026-12-07",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Utbyggers reaksjon etter opphevelsen."
+   }
+  ],
+  "konflikt_periode": "2024–2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 2,
+  "kommentar": "Opphevelsen gjaldt planvedtaket, ikke en utslippstillatelse."
+ },
+ {
+  "id": "D09",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "konflikt_periode": "2022–2023",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ingen nye treff om Lalm/Kolbotten datasenter."
+ },
+ {
+  "id": "D10",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "Crusoe er leietaker i DRA01 og har tatt hele DRA02 (40 MW, væskekjølt, Nvidia Vera Rubin)",
+    "kilde_url": "https://baxtel.com/news/crusoe-takes-40mw-second-phase-at-polar-s-hydro-powered-norway-campus",
+    "kilde_dato": "2026-10-22",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Leietaker ikke nevnt i raden."
+   },
+   {
+    "felt": "annet",
+    "ny_verdi": "DRA02 under bygging, 40 MW IT, planlagt i drift sent 2027; DRA01 12 MW i drift",
+    "kilde_url": "https://www.datacenterdynamics.com/en/news/crusoe-signs-on-for-polar-dcs-upcoming-40mw-data-center-in-norway",
+    "kilde_dato": "2026-10-21",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Byggestatus for trinn 2."
+   }
+  ],
+  "konflikt_periode": "2026",
+  "konflikt_pagaende": "nei",
+  "antall_formelle_klager": 1
+ },
+ {
+  "id": "D12",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "Frier Vest Holding AS (eid av Grenland Havn, SIVA og Bamble kommune) – avtale med BW Velora om utvikling av datasenter; plankonsulent Asplan Viak",
+    "kilde_url": "https://kommunikasjon.ntb.no/pressemelding/18927705/frier-vest-og-bw-velora-inngar-avtale-om-etablering-av-datasenter",
+    "kilde_dato": "2026-05-29",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Aktørfeltet er tomt."
+   },
+   {
+    "felt": "mw",
+    "ny_verdi": "ca. 250 (planlagt, BW Velora)",
+    "kilde_url": "https://kommunikasjon.ntb.no/pressemelding/18927705/frier-vest-og-bw-velora-inngar-avtale-om-etablering-av-datasenter",
+    "kilde_dato": "2026-05-29",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "MW-feltet er tomt; samsvarer med Statnett-kø ved Bamble TRA."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-08-10: varsel om oppstart, endring av BN1 i detaljregulering Frier Tråk (planID 382) for å avklare datasenter som underformål; ingen ny KU; frist 2026-09-11",
+    "kilde_url": "https://www.bamble.kommune.no/_f/p1/i60372439-c57a-4b55-b505-f06816eeb520/varsel-om-oppstart-av-planarbeid-2026.pdf",
+    "kilde_dato": "2026-08-10",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Presiserer dato og innhold for oppstartsvarselet."
+   }
+  ],
+  "konflikt_periode": "2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 0,
+  "kommentar": "Konfliktnivå 3 bør kontrolleres: funnet er en anmodning fra innbyggergruppe om rettslig vurdering, ikke en statlig innsigelse eller inngripen."
+ },
+ {
+  "id": "D14",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-10-09: Statsforvalteren i Agder la ut søknad fra Bulk Data Centers N01 AS mfl. om utslipp til luft fra nødstrømsaggregater for DCM101–103 (samlet over 50 MW termisk) på høring, frist 2026-11-04 (sak 2025/230)",
+    "kilde_url": "https://www.statsforvalteren.no/nb/agder/horinger/2026/11/horing-soknad-om-utslipp-til-luft-fra-stolen-datalagringspark/",
+    "kilde_dato": "2026-10-09",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Nytt formelt steg."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "Leietakere: CoreWeave (DCM102, Nvidia GB200, i drift sommeren 2025) og Ardent/Northern Data",
+    "kilde_url": "https://baxtel.com/data-center/coreweave-kristiansand-n01",
+    "kilde_dato": "2025-03",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Leietakere ikke nevnt i raden."
+   }
+  ],
+  "konflikt_periode": "2022",
+  "konflikt_pagaende": "nei",
+  "antall_formelle_klager": 0,
+  "kommentar": "Statsforvalterens innsigelse fra 2022 gjaldt Støleheia Sør i Kristiansand (nabotomt). Søknad om igjenfylling av Austre og Vestre Svarttjønn i Vennesla (høring 2026-04) kan gjelde campusutvidelse; ikke kontrollert."
+ },
+ {
+  "id": "D17",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2025-04-09: Time kommune (delegert) ga rammetillatelse for datasenter på gnr. 46/317 og 319, Undheimsvegen (BRA ca. 70 000 m², to datahaller); tiltakshaver VUU1 AS, plan 0528.00",
+    "kilde_url": "https://www.statsforvalteren.no/contentassets/1d1e56ba9f104d26964e72e682c11c36/vedlegg-25---vedtak-detaljregulering-09.04.2025_26.pdf.pdf",
+    "kilde_dato": "2025-04-09",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Rammetillatelsen mangler i raden; vedlegg til utslippssøknaden."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-05-04: forslag til reguleringsendring (plan 0320.00 Energipark på Høg-Jæren) for høydebasseng på Skjæret som skal dekke sprinklervann til Green Mountains datasenter; forslagsstiller Vial AS for Green Mountain",
+    "kilde_url": "https://www.time.kommune.no/_f/p1/i715952a5-1e4a-4e86-bec3-3273cb63db6f/endringsbeskrivelse_04-05-26.pdf",
+    "kilde_dato": "2026-05-04",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Ny tilknyttet plansak; om ca. 3 daa dyrka mark."
+   }
+  ],
+  "konflikt_periode": "2021–2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 4,
+  "kommentar": "Koblingen VUU1 AS – Green Mountain er utledet fra plannummer og sted."
+ },
+ {
+  "id": "D26",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen treff på Klimasite AS eller datasenter i Evje og Hornnes utover NVE-saken."
+ },
+ {
+  "id": "D30",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "annet",
+    "ny_verdi": "2026-10-20: Skanska og Bitzero inngikk prosjektutviklingsavtale for datasentercampus i Tunnsjødal på opptil 110 MW (2–4 bygg) som skal erstatte dagens containerløsning på 40 MW; Vertiv partner",
+    "kilde_url": "https://kommunikasjon.ntb.no/pressemelding/19111883/skanska-skal-utvikle-datasenter-i-namsskogan-sammen-med-bitzero?publisherId=89647",
+    "kilde_dato": "2026-10-20",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Ny utvidelsesplan; samsvarer med NVE-teksten om 70 MW ekstra."
+   },
+   {
+    "felt": "mw",
+    "ny_verdi": "38–40 i drift; utvidelse til opptil 110 planlagt",
+    "kilde_url": "https://kommunikasjon.ntb.no/pressemelding/19111883/skanska-skal-utvikle-datasenter-i-namsskogan-sammen-med-bitzero?publisherId=89647",
+    "kilde_dato": "2026-10-20",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Planlagt kapasitet."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "Bitzero (Exanorth) med Skanska Norge som prosjektutvikler",
+    "kilde_url": "https://kommunikasjon.ntb.no/pressemelding/19111883/skanska-skal-utvikle-datasenter-i-namsskogan-sammen-med-bitzero?publisherId=89647",
+    "kilde_dato": "2026-10-20",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Ny partner."
+   }
+  ],
+  "konflikt_periode": "2021",
+  "konflikt_pagaende": "nei",
+  "antall_formelle_klager": 1,
+  "kommentar": "Pressemeldingen bruker navnet Bitzero, ikke Exanorth. Røyrvik-anlegget (Storhaugen) står i N001."
+ },
+ {
+  "id": "D31",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen nye treff på Bifrost Edge i Arendal. Bulk kjøpte tomt på Longum Nord (Eyde Material Park, blokk 121) i juni 2026, men den står allerede i S01. KDD-tolkning 2026-09-08 (sak 26/2656, til Arendals Fossekompani) gjelder Froland/Bøylestad, ikke denne saken."
+ },
+ {
+  "id": "D33",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "mw",
+    "ny_verdi": "ca. 40 (første trinn, HER01)",
+    "kilde_url": "https://w.media/polar-data-centers-ai-data-center-project-enters-a-new-phase-in-norway/",
+    "kilde_dato": "2026-05-18",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "MW-feltet er tomt."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "Leietaker: CoreWeave (15 års leie av HER01, tidligere REC Wafer-bygget, ifølge PitchBook)",
+    "kilde_url": "https://baxtel.com/data-center/coreweave-heroya-her01",
+    "kilde_dato": "2026-05",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Leietaker ikke nevnt i raden."
+   },
+   {
+    "felt": "status_samlet",
+    "ny_verdi": "under bygging (første kapasitet tidlig 2027, resten når nettilknytningen økes sent 2027)",
+    "kilde_url": "https://baxtel.com/data-center/coreweave-heroya-her01",
+    "kilde_dato": "2026-11",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Raden står som «i planprosess (anslått)»; bare aggregatorkilde."
+   }
+  ],
+  "kommentar": "Bør bekreftes i primærkilde før status endres."
+ },
+ {
+  "id": "D35",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "konflikt_periode": "2020–2025",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 3,
+  "kommentar": "Ingen nye treff; ingen avgjørelse i innsigelsessaken funnet."
+ },
+ {
+  "id": "D38",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen nye treff."
+ },
+ {
+  "id": "D42",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "konflikt_periode": "2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ingen nye treff utover det som står i raden."
+ },
+ {
+  "id": "D43",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "merknad",
+    "ny_verdi": "Baxtel: Arcem anslår investering over 5 mrd. kr og 90–150 arbeidsplasser; Statnett-reservasjon (2025-08) med kapasitet fra tidlig 2028 og oppgradering av Rygge transformatorstasjon; drift planlagt 2028",
+    "kilde_url": "https://baxtel.com/data-center/arcem-moss",
+    "kilde_dato": "2026-03",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Mangler i raden; bare aggregatorkilde."
+   }
+  ],
+  "konflikt_periode": "2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0
+ },
+ {
+  "id": "D44",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "status_samlet",
+    "ny_verdi": "usikker (Baxtel: «In Doubt», motstand fra myndigheter/omgivelser); 100–130 MW, strøm tidligst rundt 2035; opsjon på ca. 24 daa tidl. massedeponi",
+    "kilde_url": "https://baxtel.com/data-center/arcem-bergen-langedalen",
+    "kilde_dato": "2026-08",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Supplerer status; ingen politisk avgjørelse funnet."
+   }
+  ],
+  "konflikt_periode": "2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 0,
+  "kommentar": "Fant ingen politisk behandling av planinitiativet i Bergen kommunes dokumenter."
+ },
+ {
+  "id": "E01",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen nye treff om datasenter i Eigersund."
+ },
+ {
+  "id": "E04",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "konflikt_periode": "2025",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ingen treff. Stålfjæra 28 AS (org.nr. 929270266) finnes; operatør ikke funnet. Skygard OSL3 Grorud (A06) ligger i Stanseveien 30, trolig ikke samme anlegg."
+ },
+ {
+  "id": "E05",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "konflikt_periode": "2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ingen treff på adressen."
+ },
+ {
+  "id": "E07",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "konflikt_periode": "2024",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 1,
+  "kommentar": "Ingen nye treff om Stormoen; søketreff i Balsfjord gjaldt Stormoen avfallssenter (2016)."
+ },
+ {
+  "id": "E11",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "konflikt_periode": "2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ingen nye treff utover raden."
+ },
+ {
+  "id": "E13",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "konflikt_periode": "2022–2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ingen treff på Exakraft/Lifjellmoen; Hemnes-treff gjaldt Korgen (D20)."
+ },
+ {
+  "id": "E14",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen treff på Sowrer eller Skillemo. Selskapet Alta Datasenter AS (org.nr. 926287338) finnes i Brønnøysund; koblingen er ikke kontrollert."
+ },
+ {
+  "id": "M02",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen treff på datasenter i Åsen (Levanger)."
+ },
+ {
+  "id": "M04",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen treff på «Snilldalen» datasenter; kommune fortsatt ukjent (trolig Orkland/Heim, ikke kontrollert)."
+ },
+ {
+  "id": "M07",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen nye treff på Prestøybukta."
+ },
+ {
+  "id": "M08",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen treff på datasenter i Modalen."
+ },
+ {
+  "id": "M12",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen nye treff om Sortland."
+ },
+ {
+  "id": "M13",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-03: Fyresdal kommune regulerte tomta (Molandsmoen 7B) til datasenterformål i eksisterende bygg",
+    "kilde_url": "https://baxtel.com/data-center/fossefall-fyresdal-molandsmoen-7b",
+    "kilde_dato": "2026-03",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Formelt steg ikke registrert; bør bekreftes i kommunens planregister."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-10: byggestart for første KI-fabrikk på egen tomt (Molandsmoen 28), hovedentreprenør Skorve Entreprenør; drift ventet første halvår 2027; fem Armada Leviathan-moduler, ca. 9 MW innen Q1 2027",
+    "kilde_url": "https://baxtel.com/data-center/fossefall-fyresdal",
+    "kilde_dato": "2026-10",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Byggestart; bekrefter «under bygging»."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "TU 2025-12-17: Fossefall skal bygge KI-fabrikk i Fyresdal og starter to datasenterprosjekter i kommunen",
+    "kilde_url": "https://www.tu.no/artikler/skal-bygge-ki-fabrikk-i-fyresdal/566173",
+    "kilde_dato": "2025-12-17",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Mediebekreftelse av KI-prosjektet."
+   }
+  ],
+  "kommentar": "Molandsmoen 28 kan overlappe med D04/E02 (Molandsmoen/Mylder); bør avklares om KI-fabrikken skal ha egen rad."
+ }
+]
