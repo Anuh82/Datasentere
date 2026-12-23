@@ -1,0 +1,769 @@
+[
+ {
+  "id": "N013",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2023-03: kommunestyret i Sørfold vedtok 9–8 at kommunen selv skal regulere Gjerelvmoen; forslaget om å la Northern DC starte planarbeid falt",
+    "kilde_url": "https://www.saltenposten.no/nyheter/sp-var-delt-knapt-flertall-mot-datasenter/113691",
+    "kilde_dato": "2023-03-23",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Presiserer raden: 2023-vedtaket er nå dokumentert i lokalavis, ikke bare hos Baxtel. Møtedagen er ikke oppgitt i artikkelen."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2025-11: kommunestyret opphevet 2023-vedtaket om planinitiativet (15–2)",
+    "kilde_url": "https://www.saltenposten.no/nyheter/flertallet-apnet-opp-for-datasenter-planer/495590",
+    "kilde_dato": "2025-11-20",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Eget steg som mangler i raden. Datoen er publiseringsdato; møtedato er ikke oppgitt."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2025-11-25: plan- og ressursutvalget sa ja til oppstart av reguleringsplan (5–3)",
+    "kilde_url": "https://www.saltenposten.no/nyheter/gir-gront-lys-for-a-planlegge-datasenter/496619",
+    "kilde_dato": "2025-11-26",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Raden sier at kommunestyret ga tillatelsen; det var utvalget. Datoen er utledet av «tirsdag»."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2023-04: Northern DCs advokat hevdet at vedtaket var ugyldig og varslet kontakt med Statsforvalteren hvis saken ikke ble tatt opp på nytt",
+    "kilde_url": "https://www.saltenposten.no/nyheter/vil-kontakte-statsforvalteren/352927",
+    "kilde_dato": "2023-04-27",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Rettslig innsigelse fra utbygger, men ingen innsendt klage er dokumentert. Nivå 1 beholdes derfor."
+   }
+  ],
+  "konflikt_periode": "2023–2025",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Kommunens varselsbrev kunne ikke hentes. Vurder om advokatbrevet skal regnes som nivå 2."
+ },
+ {
+  "id": "N014",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "sted",
+    "ny_verdi": "Skarsteindalen, Andøya (fjellhall ca. 9 000 m²)",
+    "kilde_url": "https://www.northsafe.no/",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Stedet framgår av Andøyposten 2023-01-05, arealet av selskapets egen side (udatert)."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "Northsafe Andøya AS (Terje Tinholt)",
+    "kilde_url": "https://www.vol.no/nyheter/andoyposten/n/0Q91qE/jobber-for-aa-etablere-datasenter-i-5-000-kvadratmeter-stor-fjellhall",
+    "kilde_dato": "2023-01-05",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Eiendomsutvikler Tinholt står bak både datasenterplanen og selskapet."
+   }
+  ],
+  "kommentar": "Ingen formelle steg funnet. Overskrifter i Aftenposten og Forsvarets forum tyder på at eieren nå vil leie ut hallen til Forsvaret, men artiklene er ikke lest."
+ },
+ {
+  "id": "N015",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "merknad",
+    "ny_verdi": "Kommunen overtok Kolos gjennom Narvikgården KF etter kommunesammenslåingen 2020-01-01: aksjene for 1 krone, samlet kostnad ca. 14,1 mill. kr",
+    "kilde_url": "https://www.nrk.no/nordland/xl/datasenter-i-ballangen-skulle-redde-bygda_-men-dodsfall-og-kryptoselskap-stoppet-kolos-og-lillebo-1.15483391",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Avklarer det raden sier er ukjent. Artikkelens dato framgikk ikke av kopien."
+   },
+   {
+    "felt": "annet",
+    "ny_verdi": "2025-10-30: Narvik kommunestyre vedtok detaljregulering for Ballangen industri- og næringsområder (planID 2022006, sak 111/25). Forslagsstiller Aker Narvik; klagefrist 2025-12-02",
+    "kilde_url": "https://www.narvik.kommune.no/kunngjoringer/kunngjoring-av-planvedtak-detaljregulering-for-ballangen-industri-og-naringsomrader.8476.aspx",
+    "kilde_dato": "2025-10-30",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Vedtaket er sikkert, men det er ikke bekreftet at planen omfatter datasentertomta. Kunngjøringen nevner ikke datasenter."
+   }
+  ],
+  "kommentar": "Aker Nscale har hatt en egen stedsside for Ballangsleira (nå omdirigert til nscale.com). Fremover har en sak om klager i Ballangen, men den var ikke tilgjengelig. Konfliktnivå foreslås ikke endret før koblingen er avklart."
+ },
+ {
+  "id": "N030",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-09-24: kommunestyret ga ÅKE fullmakt til salg/opsjon på Haukåsen (sak 097/26)",
+    "kilde_url": "https://www.ialesund.no/aktuelt/avtale-om-mulig-areal-for-datasenter/181412",
+    "kilde_dato": "2026-12-03",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Saksnummer i iÅlesund; datoen bekreftes av Sunnmørsposten 2026-12-06. Raden manglet utfallet."
+   },
+   {
+    "felt": "annet",
+    "ny_verdi": "2026-12-03 (kjent): ikke-bindende intensjonsavtale gir Fjordcore Sjøholt enerett til å forhandle om ca. 100 daa til 2027-03-19; utbygging krever ny reguleringsplan",
+    "kilde_url": "https://www.ialesund.no/aktuelt/avtale-om-mulig-areal-for-datasenter/181412",
+    "kilde_dato": "2026-12-03",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Bekreftes av Tafjords prosjektside."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "Fjordcore Sjøholt AS (Tafjord Kraft); Ålesund kommunale eigedom KF som grunneier",
+    "kilde_url": "https://www.tafjord.no/prosjekter-og-utvikling/datasenter/sjoholt",
+    "kilde_dato": "2026-12-03",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Konkret datasenteraktør etter at Valgermo ble stanset."
+   },
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://www.smp.no/meninger/leserinnlegg/o/aGPyMA/vi-vil-deretter-invitere-til-budgivning",
+    "kilde_dato": "2026-12-06",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Gert Rietman (Naturvernforbundet Ålesund) kritiserer prosessen og krever innsyn i avtalen."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 0,
+  "kommentar": "Haukåsen er nå alternativ tomt for N031. Rettighetshaver og prosjekt er de samme, men radene bør holdes atskilt."
+ },
+ {
+  "id": "N031",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "annet",
+    "ny_verdi": "2026-11-09: fire søknader om nettilknytning, 4 × 100 MW; kapasitet er ikke tildelt",
+    "kilde_url": "https://www.tafjord.no/prosjekter-og-utvikling/datasenter/sjoholt",
+    "kilde_dato": "2026-11-09",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Utbyggers egen side; raden daterer søknaden til august."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "2026-11-20: Tafjord satte arbeidet med Valgermo på pause; fra 2026-12-03 forhandles det om Haukåsen (N030)",
+    "kilde_url": "https://www.tafjord.no/prosjekter-og-utvikling/datasenter/sjoholt",
+    "kilde_dato": "2026-12-03",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Utbyggers side; Haukåsen-delen bekreftes av iÅlesund."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-11: motstand fra Naturvernforbundet Ålesund, leder i Ørskog kommunedelsutvalg, naboer og gruppa GØLV (150 underskrifter)",
+    "kilde_url": "https://www.ialesund.no/aktuelt/faren-er-ikke-over/178837",
+    "kilde_dato": "2026-11-18",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Raden navngir ikke motstanderne."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 0,
+  "kommentar": "Stansen 2026-11-17 er bekreftet av NTB/Bygg.no. stoppet_av bør rettes til planutvalget, slik merknaden alt sier."
+ },
+ {
+  "id": "N033",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-02-26: Stjørdal kommunestyre vedtok detaljregulering for Lauvåsen næringspark (planID 5008, sak 26/26); klagefrist 2026-03-24",
+    "kilde_url": "https://www.stjordal.kommune.no/tjenester/politikk-og-planer/horing-og-kunngjoringer/vedtatte-planer-og-planprogram-klagemulighet.39225.aspx",
+    "kilde_dato": "2026-02-26",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Raden manglet dato og saksnummer for sluttvedtaket."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-03: Naturvernforbundet Trøndelag klaget på planvedtaket; klagen ble publisert 2026-03-25, dagen etter fristen",
+    "kilde_url": "https://naturvernforbundet.no/trondelag/klage-pa-detaljreguleringsplan-for-lauvasen-naeringspark/",
+    "kilde_dato": "2026-03-25",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Presiserer klager og tid. Innsendingsdato er ukjent, så klagen kan være rettidig."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-10-23: Naturvernforbundet i Stjørdal og Meråker krevde at datasenteret på Frigården stoppes",
+    "kilde_url": "https://naturvernforbundet.no/trondelag/nei-takk/",
+    "kilde_dato": "2026-10-23",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Ny motstand rettet direkte mot datasenteret. Organisasjonens egen side."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-10: partiene i Stjørdal er delt i synet på datasenteret",
+    "kilde_url": "https://www.bladet.no/nyheter/n/aO3kVd/splittet-om-datasenter-slike-lovnader-har-vi-lite-tro-paa",
+    "kilde_dato": "2026-10-17",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Bare tittel, ingress og bildetekst er lest."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "Verne Norway AS; skal ha opsjon på eiendomsselskapet Lauvåsen 2 Eiendom",
+    "kilde_url": "https://www.bladet.no/nyheter/n/RzLBbd/i-dette-omraadet-vil-de-bygge-et-stort-datasenter-i-stjoerdal",
+    "kilde_dato": "2025-09-01",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Opsjonen står i ingressen fra 2025; Verne Norway navngis i Bladet 2026-10-17."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 1,
+  "kommentar": "Koblingen mellom Verne og Lauvåsen er nå dokumentert i lokalavis, ikke bare hos Baxtel. Utfallet av klagen er ikke funnet. NVEs PlanNett har en konseptvalgutredning med tittelen «Tilknyte datasenter på Frigården» (20250030), men innholdet kunne ikke leses."
+ },
+ {
+  "id": "N034",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen ny informasjon om en egen Eidum-tomt. Lokalavisene omtaler bare Verne ved Lauvåsen/Frigården i Stjørdal, så dette kan være samme prosjekt som N033 med større nettsøknad. Ikke bekreftet."
+ },
+ {
+  "id": "N036",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "merknad",
+    "ny_verdi": "2026-11: Fossefall vurderer å pause Åfjord (6 MW i kø) etter Statnetts stans og varslede statlige regler",
+    "kilde_url": "https://no.headtopics.com/news/statnett-fryser-ny-str-mtillatelse-for-datasentre-men-sju-89940071",
+    "kilde_dato": "2026-11-17",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Gjengivelse av E24-sak; styrker Baxtel-opplysningen, men originalen kunne ikke leses."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "2021: Northern Data vurderte datasenter i Stordalen og ventet på nettilknytning hos Statnett",
+    "kilde_url": "https://www.fosna-folket.no/naeringsliv/n/5Gjjwe/venter-fortsatt-paa-groent-lys-for-dataselskap-bitcoin-er-ikke-formaalet",
+    "kilde_dato": "2021-09-30",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Tidligere interessent samme sted; bare ingress er lest. Om det er nøyaktig samme tomt er ikke bekreftet."
+   }
+  ],
+  "kommentar": ""
+ },
+ {
+  "id": "N043",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-08/09: formannskapet er delt; varaordføreren (KrF) vil avslutte saken, ordføreren (Ap) vil utrede først",
+    "kilde_url": "https://frolendingen.no/ordforeren-vil-utrede-varaordforeren-frykter-rotterace/19.10511",
+    "kilde_dato": "2026-09-01",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Utdyper voteringen 5–2. Bare ingress og bildetekst er lest."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "2026-08-17: utbygger orienterte utviklingsutvalget; målet er vedtatt reguleringsplan innen kommunestyreperioden er ute",
+    "kilde_url": "https://www.froland.kommune.no/politikk-og-medvirkning/styrer-rad-og-utvalg/utviklingsutvalget/~/_f/p1/i2dbc6a52-7d50-4b67-90dc-3e3e805e941d/oppsummering-utviklingsutvalget-august-2026.pdf",
+    "kilde_dato": "2026-08-17",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Kommunalt referat med framdriftsplan."
+   }
+  ],
+  "konflikt_periode": "2025–2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 1,
+  "kommentar": "Debatten fortsatte i leserinnlegg i oktober og november 2026. Ingen nye formelle steg etter 2026-08-27 funnet."
+ },
+ {
+  "id": "N048",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "mw",
+    "ny_verdi": "inntil 210",
+    "kilde_url": "https://www.sognutvikling.no/vangsnes-prosjektside",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Utbyggers udaterte prosjektside. Stemmer med summen av de to Statnett-køpostene (120 + 90 MW)."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "Utbygger oppgir at området (ca. 170 daa) er regulert i arealplanen, og at forprosjekt og nettanalyse er i gang",
+    "kilde_url": "https://www.sognutvikling.no/vangsnes-prosjektside",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Planstatus er utbyggers egen opplysning og er ikke kontrollert mot kommunen."
+   }
+  ],
+  "kommentar": ""
+ },
+ {
+  "id": "N054",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen ny informasjon. Vestlendingen omtalte saken som under utforsking 2026-08-19. Ingen kommunal sak i Eidfjord funnet."
+ },
+ {
+  "id": "N067",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ingen vedtak etter høringsfristen 2026-06-15 funnet. Kommunens plansider svarte ikke ved henting, så saken bør sjekkes manuelt."
+ },
+ {
+  "id": "N068",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "merknad",
+    "ny_verdi": "2026-11: Tinfos har inngått avtale som kan gi datasenter på Notodden; ulike tomter vurderes",
+    "kilde_url": "https://www.varden.no/nyheter/naeringsliv/n/QrlGQx/vil-bygge-datasenter-vurderer-ulike-tomter",
+    "kilde_dato": "2026-11-11",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Avtalen er nå omtalt av Varden og NRK, så prosjektet er ikke lenger bare kjent fra Baxtel. Tomta er ikke endelig."
+   }
+  ],
+  "kommentar": "Bare Vardens ingress er lest; NRK-artiklene kunne ikke hentes. Kommunestyrets behandling i november er fortsatt ikke verifisert."
+ },
+ {
+  "id": "N072",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://www.l-a.no/nyheter/n/gkrdoq/kjoeler-ned-bekymringer-for-datasenterplanene",
+    "kilde_dato": "2026-08-12",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Naboer og fiskeforening har uttrykt bekymring."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-08: naboer og fiskeforening er bekymret for stråling og for laks og elvemusling i Audna; Otterlei avviser bekymringen",
+    "kilde_url": "https://www.l-a.no/nyheter/n/gkrdoq/kjoeler-ned-bekymringer-for-datasenterplanene",
+    "kilde_dato": "2026-08-12",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Første dokumenterte motstand. Bare ingress er lest."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "2026-11-09: Otterlei holder fast ved tidsplanen tross varslet statlig ordning; oppstart er planlagt i 2027",
+    "kilde_url": "https://www.l-a.no/nyheter/n/g3P2Ja/holder-fast-ved-tidsplanen-tross-nye-datasenter-grep",
+    "kilde_dato": "2026-11-09",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Oppstartsåret står i samme avis 2026-05-11."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ingen formelle steg i Lindesnes kommune funnet."
+ },
+ {
+  "id": "N073",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ingen ny informasjon etter 2026-11-12. NRK og Avisen Agder kan ikke hentes automatisk."
+ },
+ {
+  "id": "N075",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "merknad",
+    "ny_verdi": "2026-08: Filipstad AS kontaktet Sør-Fron, Nord-Fron og Ringebu på vegne av norske investorer for å finne datasentertomt (20–200 daa)",
+    "kilde_url": "https://www.dolen.no/nyheter/n/vrzvR4/nytt-selskap-har-tatt-kontakt-om-aa-bygge-datasenter-i-midtdalen",
+    "kilde_dato": "2026-08-30",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Navngir mulig ny utbygger. Ingen konkret plan."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "nei",
+  "antall_formelle_klager": 0,
+  "kommentar": "Fossefalls uttrekk er bekreftet av Dølen 2026-09-17. Uttrekket skyldtes nettkø; nivå 4 hviler på at skoletomta ble tatt ut etter lokal motstand."
+ },
+ {
+  "id": "N079",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-10: Halden kommunestyre vedtok planprogrammet for Saugbrugs etter en tidligere utsettelse",
+    "kilde_url": "https://www.inderes.fi/en/releases/nskog-halden-municipal-council-adopts-planning-programme-for-saugbrugs-industrial-site",
+    "kilde_dato": "2026-10-30",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Børsmelding fra Norske Skog. Møtedato og votering er ikke oppgitt."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "Norske Skog Saugbrugs AS (tiltakshaver), Asplan Viak; samarbeidet med Green Mountain avsluttet 2026-10-31, ny partner søkes",
+    "kilde_url": "https://www.inderes.fi/en/releases/nskog-norske-skog-continues-data-centre-development-at-saugbrugs-and-seeks-new-partner",
+    "kilde_dato": "2026-11-01",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Intensjonsavtalen utløp uten forlengelse; børsmelding, også omtalt av E24 og datacenters.news."
+   },
+   {
+    "felt": "mw",
+    "ny_verdi": "80–100 (Norske Skogs børsmelding 2026-11-01)",
+    "kilde_url": "https://www.inderes.fi/en/releases/nskog-norske-skog-continues-data-centre-development-at-saugbrugs-and-seeks-new-partner",
+    "kilde_dato": "2026-11-01",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Nyere og lavere tall enn planinitiativets anslag."
+   },
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://www.nrk.no/ostfold/uenighet-om-datasenter-pa-saugbrugs-1.18067765",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "NRK-tittel om uenighet og flere kritiske innlegg i Halden Arbeiderblad, blant annet fra LO Halden. Bare titlene er sett; datoen er ikke bekreftet."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 0,
+  "kommentar": "Halden Arbeiderblad kan ikke hentes automatisk. Votering og møtedato bør sjekkes i kommunens protokoll."
+ },
+ {
+  "id": "N080",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://www.smaalenene.no/lang-debatt-om-nytt-naringsomrade-svein-advarer-mot-a-si-ja-til-stromsluk/s/5-38-1875633",
+    "kilde_dato": "",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Tittelen viser politisk debatt og advarsel mot kraftkrevende etablering. Sammenfaller med MDG-forslaget om forbud (3–42) som alt står i raden. Artikkelen er ikke lest."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "nei",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ingen klage og ingen datasenteraktør funnet."
+ },
+ {
+  "id": "N084",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-04/05: planprogram for Numedal Næringspark på høring (plan-ID 2026/001); kommunens svar på innspill er datert 2026-05-30",
+    "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/7953e917-e87d-4a57-ab64-d7ffba7802a3.pdf",
+    "kilde_dato": "2026-05-30",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Kommunalt dokument. Fastsatt planprogram er ikke bekreftet."
+   },
+   {
+    "felt": "mw",
+    "ny_verdi": "15 (første byggetrinn)",
+    "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/7953e917-e87d-4a57-ab64-d7ffba7802a3.pdf",
+    "kilde_dato": "2026-05-30",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Høringsdokumentet; samme tall i BeBeez og hos Naturvernforbundet."
+   },
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/7953e917-e87d-4a57-ab64-d7ffba7802a3.pdf",
+    "kilde_dato": "2026-05-30",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Minst åtte innbyggere sendte kritiske høringsinnspill."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-04/05: minst åtte kritiske innspill fra innbyggere om støy, vann, strøm og bygdas identitet",
+    "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/7953e917-e87d-4a57-ab64-d7ffba7802a3.pdf",
+    "kilde_dato": "2026-05-30",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Raden har ingen konfliktopplysninger."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-06: Naturvernforbundet i Numedal og Buskerud krevde grundig konsekvensutredning og forbud mot kryptoutvinning",
+    "kilde_url": "https://naturvernforbundet.no/buskerud/lokallag/numedal/",
+    "kilde_dato": "2026-10-02",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Uttalelsen er datert juni og publisert 2026-10-02. Lenken går til lokallagets oversikt."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 0,
+  "kommentar": "Bare deler av høringsdokumentet er lest ordrett. Ingen planvedtak eller avklaring av Fossefalls rolle etter mai funnet."
+ },
+ {
+  "id": "N092",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "mw",
+    "ny_verdi": "8",
+    "kilde_url": "https://www.datacentermap.com/norway/bryne/green-horizon-vidar/",
+    "kilde_dato": "",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Bare aggregator, og siden virker utdatert (oppgir drift fra juli 2025)."
+   }
+  ],
+  "kommentar": "Ingen kommunal sak i Time funnet. Green Horizon oppgir 96 MW samlet for tre prosjekter i Stavanger-regionen (2026-06-09)."
+ },
+ {
+  "id": "N093",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "Green Horizon; Wiig Gartneri (samarbeidspartner)",
+    "kilde_url": "https://kommunikasjon.ntb.no/pressemelding/17973375/et-av-landets-storste-gartneri-gar-sammen-med-nytt-datasenterselskap-for-gjenbruk-av-energi-og-reduksjon-av-c02?publisherId=17848550&lang=no",
+    "kilde_dato": "2023-06-12",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Samme sted og konsept som Baxtels Odin, men navnet Odin er ikke brukt i pressemeldingen."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "2023-06-12: avtale om datasenter ved Wiig Gartneri kunngjort, med planlagt byggestart høsten 2023 og innflytting høsten 2024",
+    "kilde_url": "https://kommunikasjon.ntb.no/pressemelding/17973375/et-av-landets-storste-gartneri-gar-sammen-med-nytt-datasenterselskap-for-gjenbruk-av-energi-og-reduksjon-av-c02?publisherId=17848550&lang=no",
+    "kilde_dato": "2023-06-12",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Gjennomføring er ikke bekreftet; Baxtel fører fortsatt tomta som reserve."
+   }
+  ],
+  "kommentar": ""
+ },
+ {
+  "id": "S03",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen treff på Northern DC i Balsfjord. Et eget initiativ i Nordkjosbotn ligger i _nye.json og kan gjelde samme nettbehov, men aktøren er en annen."
+ },
+ {
+  "id": "S07",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "status_samlet",
+    "ny_verdi": "trukket",
+    "kilde_url": "https://www.porten.no/nyheiter/n/GPQ0GJ/datasenteret-paa-haabakken-tok-ei-uventa-vending",
+    "kilde_dato": "2026-12-21",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Utbygger trakk saken før avstemning i kommunestyret. Bare ingress og bildetekst er lest; begrunnelsen er ukjent."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-12-17: saken kom til Lærdal kommunestyre, men utbygger hadde trukket den og det ble ikke stemt",
+    "kilde_url": "https://www.porten.no/nyheiter/n/GPQ0GJ/datasenteret-paa-haabakken-tok-ei-uventa-vending",
+    "kilde_dato": "2026-12-21",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Datoen er utledet av «torsdag» i en artikkel publisert 2026-12-21."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-12-02: utvalg for miljø- og samfunnsutvikling behandlet reguleringsendringen; én stemme skilte, og avisen omtaler utfallet som nei",
+    "kilde_url": "https://www.porten.no/nyheiter/n/ezKkLy/seier-nei-til-datasenter",
+    "kilde_dato": "2026-12-03",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Møtedatoen er fra kronikken 2026-11-21. Eksakt votering er ikke lest."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-06-18: kommunestyret fikk første orientering; høsten 2026 avgrenset høring av reguleringsendring med frist 2026-11-16",
+    "kilde_url": "https://www.porten.no/meiningar/o/yz30ea/om-datasenter-generelt-og-plan-for-haabakken-i-laerdal-spesielt",
+    "kilde_dato": "2026-11-21",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Fra kronikk av lokalpolitiker; støtter eInnsyn-opplysningen i raden."
+   },
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://www.porten.no/nyheiter/n/ezKkLy/seier-nei-til-datasenter",
+    "kilde_dato": "2026-12-03",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Delt utvalg og uttalt motstand fra Ap-politiker. Nivå 4 foreslås ikke, fordi grunnen til uttrekket ikke er kjent."
+   },
+   {
+    "felt": "sted",
+    "ny_verdi": "Håbakken 2, Håbakken næringspark, Lærdal",
+    "kilde_url": "https://www.porten.no/nyheiter/n/7pmXmK/her-vil-dei-byggje-ki-datasenter-dette-maa-fordoeyast-litt",
+    "kilde_dato": "2026-06-19",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Tomta og kommunen er nå bekreftet."
+   },
+   {
+    "felt": "mw",
+    "ny_verdi": "34 (fase 1: 4)",
+    "kilde_url": "https://www.porten.no/meiningar/o/yz30ea/om-datasenter-generelt-og-plan-for-haabakken-i-laerdal-spesielt",
+    "kilde_dato": "2026-11-21",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Raden har 34 MW; trinn 1 er nytt."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "Håbakken Næringspark AS (Vestaksen Eiendom AS)",
+    "kilde_url": "https://www.porten.no/meiningar/o/yz30ea/om-datasenter-generelt-og-plan-for-haabakken-i-laerdal-spesielt",
+    "kilde_dato": "2026-11-21",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Kronikken knytter Vestaksen Eiendom til prosjektet."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Viktigste funn i kjøringen. Hvis utbygger trakk seg på grunn av lokal motstand, skal nivået være 4: les Porten-saken i sin helhet."
+ },
+ {
+  "id": "S08",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "Trolig ESS-Installasjon AS (org.nr. 943785260), elektroinstallatør på Trollåsen i Nordre Follo",
+    "kilde_url": "https://virksomhet.brreg.no/nb/oppslag/enheter/943785260",
+    "kilde_dato": "",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Navnelikhet med Statnetts «ESS-Istallasjon»; funnet via søketreff i registre. Kobling til et datasenter er ikke bekreftet."
+   }
+  ],
+  "kommentar": "Kunden kan være en elektroentreprenør som søker for andre."
+ },
+ {
+  "id": "S09",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen tomt funnet. digi.no (2026-11-12) skriver at atNorth trakk 50, 46 og 30 MW. De to første svarer til Minne (S50), og de siste 30 MW er knyttet til Indre Østfold/Sør-Odal. Frogner ser derfor ikke ut til å være trukket."
+ },
+ {
+  "id": "S12",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen treff på et Fossefall-prosjekt i Skien eller Porsgrunn."
+ },
+ {
+  "id": "S16",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "merknad",
+    "ny_verdi": "NRK-kilden om «ny avtale» i Kvinesdal gjelder trolig Kvina Datapark AS, ikke Arcem",
+    "kilde_url": "https://apress.no/signert-ny-avtale-om-datasenter-i-kvinesdal/",
+    "kilde_dato": "2026-09-18",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Agder Press omtaler Kvina Datapark med samme tittel. NRK-saken kunne ikke leses. Kvina Datapark er lagt i _nye.json."
+   }
+  ],
+  "kommentar": "Ingen politisk behandling av Arcems plan funnet etter 2026-10-26."
+ },
+ {
+  "id": "S17",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Se S16. Ingen ny informasjon."
+ },
+ {
+  "id": "D39",
+  "sokt": false,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-11: rundt 80 personer marsjerte på Tynset mot datasenterplanene i Tylldalen",
+    "kilde_url": "https://klassekampen.no/artikkel/2026-12-09/bare-to-av-ti-i-norge-vil-ha-nye-datasentre-det-er-mer-eller-mindre-bortkasta-ressurser",
+    "kilde_dato": "2026-12-09",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Bare ingress er lest."
+   },
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://klassekampen.no/artikkel/2026-12-09/bare-to-av-ti-i-norge-vil-ha-nye-datasentre-det-er-mer-eller-mindre-bortkasta-ressurser",
+    "kilde_dato": "2026-12-09",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Organisert protest."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 0,
+  "kommentar": "Ikke i bolken; bifunn, derfor sokt = false. Tynsetingen har en sak fra 2026 om at planarbeidet starter (ikke lest)."
+ },
+ {
+  "id": "N017",
+  "sokt": false,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-12: Kautokeino kommunestyre fikk 864 underskrifter mot datasenteret, men stanset ikke byggingen",
+    "kilde_url": "https://www.altaposten.no/nyheter/n/JnE3Xj/stoppet-ikke-datasenter-vil-ha-mer-fakta",
+    "kilde_dato": "2026-12-20",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Altaposten og Ságat omtaler begge underskriftene; møtet var trolig 2026-12-17. Vedtaket er bare lest hos Altaposten."
+   }
+  ],
+  "kommentar": "Ikke i bolken; bifunn, derfor sokt = false.",
+  "konflikt_pagaende": "ja"
+ },
+ {
+  "id": "D17",
+  "sokt": false,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-10-14: FNF Rogaland ba Statsforvalteren om lovlighetskontroll og oppheving av rammetillatelsen fra 2025-04-09, blant annet fordi prosjektet mangler egen konsekvensutredning",
+    "kilde_url": "https://fnf-nett.no/uttalelser-horinger/wp-content/uploads/sites/19/2026/10/Anmodning-om-lovlighetskontroll.pdf",
+    "kilde_dato": "2026-10-14",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Raden nevner krav om lovlighetskontroll (2026-11); dette gir avsender, brevdato og grunnlag, og er trolig samme krav. Svar fra Statsforvalteren er ikke funnet."
+   }
+  ],
+  "konflikt_periode": "2021–2026",
+  "konflikt_pagaende": "ja",
+  "kommentar": "Ikke i bolken; bifunn, derfor sokt = false."
+ },
+ {
+  "id": "E07",
+  "sokt": false,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-09: Balsfjord kommunestyre vedtok med flertall å utrede KI-datasenter på Stormoen; tre stemte nei",
+    "kilde_url": "https://www.fagbladet.no/nyheter/her-kan-det-komme-et-nytt-datasenter-vi-er-nodt/762387",
+    "kilde_dato": "2026-10-28",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Ble ikke funnet i kjøringen 2026-12-22. Vedtak om utredning, ikke bygging."
+   }
+  ],
+  "konflikt_periode": "2024–2026",
+  "konflikt_pagaende": "ja",
+  "kommentar": "Ikke i bolken; bifunn, derfor sokt = false."
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "navn": "Kvina Datapark",
+  "kommune": "Kvinesdal",
+  "aktor": "Kvina Datapark AS (Åge Breimoen, Tore Knapskog, Eilif Sandvand Galdal); ikke navngitt nordisk datasenteraktør",
+  "beskrivelse": "Signert avtale med stor datasenteraktør; investering inntil 20 mrd. kr og ca. 150 faste arbeidsplasser. Kontakten med kommunen er gjenopptatt.",
+  "kilde_url": "https://apress.no/signert-ny-avtale-om-datasenter-i-kvinesdal/",
+  "dato": "2026-09-18",
+  "sikkerhet": "sikker",
+  "mulig_samme_som": ""
+ },
+ {
+  "navn": "Flytende datasenter i Fedafjorden",
+  "kommune": "Kvinesdal",
+  "aktor": "ukjent",
+  "beskrivelse": "Tittel i Avisen Agder om at et flytende datasenter i Fedafjorden vurderes. Artikkelen er ikke lest; kan være samme initiativ som Kvina Datapark.",
+  "kilde_url": "https://www.avisenagder.no/kan-gi-flere-titalls-arbeidsplasser-og-millioner-til-kommunekassa-ser-pa-mulighetene-for-flytende-datasenter-i-fedafjorden/s/5-99-1491956",
+  "dato": "",
+  "sikkerhet": "mulig",
+  "mulig_samme_som": ""
+ },
+ {
+  "navn": "Nordkjosbotn Sør",
+  "kommune": "Balsfjord",
+  "aktor": "Dag-Kjetil Hansen og Stein Tore Gustavsen",
+  "beskrivelse": "Formannskapet åpnet enstemmig, trolig i juni 2025, for omregulering til datasenter. Første trinn ca. 800 m², investering 150–250 mill. kr. Status i 2026 er ukjent.",
+  "kilde_url": "https://www.heibalsfjord.no/naeringsliv-aktuelt-i-naeringslivets/datasenter-pa-vei-til-nordkjosbotn",
+  "dato": "2025-09-06",
+  "sikkerhet": "sannsynlig",
+  "mulig_samme_som": "S03"
+ },
+ {
+  "navn": "Arcem Uvdal (Stormogen)",
+  "kommune": "Nore og Uvdal",
+  "aktor": "Arcem AS",
+  "beskrivelse": "Arcem orienterte formannskapet i januar 2025 og ba kommunen holde av tomt (ca. 12 daa). Politikerne ville være med videre i februar 2025. Senere status er ukjent.",
+  "kilde_url": "https://www.hallingdolen.no/nyheiter/n/OoX85A/lufta-ideen-om-aa-bygge-datasenter-selskapet-tek-alle-kostnader-mot-at-kommunen-held-av-tomt",
+  "dato": "2025-01-26",
+  "sikkerhet": "sannsynlig",
+  "mulig_samme_som": ""
+ },
+ {
+  "navn": "Arcem Sauda",
+  "kommune": "Sauda",
+  "aktor": "Arcem AS",
+  "beskrivelse": "Arcem oppgis som ett av selskapene som planlegger datasenter i Sauda; spillvarme til matproduksjon. Trolig én av interessentene i kommunens tomteprosess.",
+  "kilde_url": "https://www.arcem.no/",
+  "dato": "2026-08-20",
+  "sikkerhet": "sannsynlig",
+  "mulig_samme_som": "N061"
+ },
+ {
+  "navn": "atNorth Indre Østfold/Sør-Odal (trukket)",
+  "kommune": "Indre Østfold og/eller Sør-Odal",
+  "aktor": "atNorth",
+  "beskrivelse": "atNorth har trukket reservert nettkapasitet for planer i Indre Østfold og Sør-Odal på grunn av lang ventetid. Tomter er ikke kjent. 96 av 126 MW svarer til Minne-saken.",
+  "kilde_url": "https://www.digi.no/datasenter/dropper-flere-datasenterplaner-i-norge-ble-for-lenge-a-vente-pa-strom/7180907",
+  "dato": "2026-11-12",
+  "sikkerhet": "sannsynlig",
+  "mulig_samme_som": "S50"
+ },
+ {
+  "navn": "Filipstad AS, tomtesøk i Midtdalen",
+  "kommune": "Nord-Fron, Sør-Fron, Ringebu",
+  "aktor": "Filipstad AS (Rolf Sirevaag) for norsk investorgruppe",
+  "beskrivelse": "Henvendelse til tre kommuner om datasentertomt på 20–200 daa. Ingen konkret tomt eller plan.",
+  "kilde_url": "https://www.dolen.no/nyheter/n/vrzvR4/nytt-selskap-har-tatt-kontakt-om-aa-bygge-datasenter-i-midtdalen",
+  "dato": "2026-08-30",
+  "sikkerhet": "sannsynlig",
+  "mulig_samme_som": "N075"
+ }
+]
