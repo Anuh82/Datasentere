@@ -1,0 +1,696 @@
+[
+ {
+  "id": "S21",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen treff på Exanext eller datasenter i Vefsn. Søsterselskapet Exakraft har konsesjon i Evje og Hornnes (D25), men er ikke i drift der."
+ },
+ {
+  "id": "S24",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "sted",
+    "ny_verdi": "Sunnfjord næringspark (Moskog), tomt K2, ca. 40 daa",
+    "kilde_url": "https://www.sunnfjord.kommune.no/aktuelt-fra-kommunen/no-skjer-mykje-i-naringsparken.37395.aspx",
+    "kilde_dato": "2026-10-20",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Kommunen oppgir at ARCEM har opsjon her. Tomta var ukjent i raden."
+   },
+   {
+    "felt": "annet",
+    "ny_verdi": "Opsjon på K2; ARCEM har meldt til kommunen at de vil løse den inn",
+    "kilde_url": "https://www.sunnfjord.kommune.no/aktuelt-fra-kommunen/no-skjer-mykje-i-naringsparken.37395.aspx",
+    "kilde_dato": "2026-10-20",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Kommunens egen nettside. Dato er sist endret-dato."
+   },
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://www.vestlendingen.no/artikler/datasentre-star-i-ko-for-a-bli-bygget-men-motstanden-oker",
+    "kilde_dato": "2026-08-19",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Vestlendingen omtaler heftig debatt om datasenter på Moskog. Debatten gjelder trolig først og fremst nabotomta (N053)."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Egen sak ved siden av N053 Lefdal i samme næringspark. Firda har debattinnlegg mot datasenter på Moskog, men de kunne ikke leses. Kommunens energiplan (2026-01-23) regner med et datasenter på 40 MW, samme tall som i Statnett-køen."
+ },
+ {
+  "id": "S25",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "NPG Holding er ikke identifisert. Eiktyr Data AS (N035) er ifølge Småbylista (2026-05-30) heleid av Norsk Industriutvikling; NPG nevnes ikke der."
+ },
+ {
+  "id": "S27",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "annet",
+    "ny_verdi": "Områderegulering Follummoen (plan 424) er ikke vedtatt per 2025-11-25: Statens vegvesens innsigelse mot rundkjøring sto igjen; mekling og eventuelt KDD-behandling gjenstår",
+    "kilde_url": "https://www.ringerike.kommune.no/contentassets/8d064078b4024b5a900f91c451be8659/424-omraderegulering-follummoen---orientering-til-formannskapet-25.11.2025.pdf",
+    "kilde_dato": "2025-11-25",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Planen åpner for datasenter og er en forutsetning for området. Dokumentet nevner ikke TikTok."
+   }
+  ],
+  "kommentar": "E24 («Tiktok vurderer nytt datasenter i Norge») og Ringerikes Blad («TikTok i strømkø i Hønefoss») bekrefter saken i titlene, men artiklene kunne ikke leses: https://e24.no/naeringsliv/i/Ab0483/tiktok-vurderer-nytt-datasenter-i-norge. Resultatet av meklingen er ikke funnet."
+ },
+ {
+  "id": "S32",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "merknad",
+    "ny_verdi": "Trolig samme prosjekt som Kiseåsen i M17 (Cloudberry Develop og Løvenskiold, ca. 160 MW)",
+    "kilde_url": "https://www.inderes.dk/en/releases/cloud-cloudberry-clean-energy-asa-presenting-at-pareto-securities-energy-conference-and-announces-a-signed-agreement-for-200-mw-powered-land-development",
+    "kilde_dato": "2026-09-15",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Børsmeldingen omtaler et Skien-prosjekt på ca. 160 MW med Løvenskiold. Samme effekt og grunneier som LF Prosjekt 3; koblingen er en slutning."
+   }
+  ],
+  "kommentar": "Hvis koblingen stemmer, bør konflikt og plansteg fra M17 (planID 2026009) gjelde også her, eller radene slås sammen. Konfliktnivå foreslås ikke endret før det er avklart."
+ },
+ {
+  "id": "S33",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen nye steg etter mars 2026. Skien-politikernes brems for nye datasentre (M17, november 2026) kan også ramme dette prosjektet, siden området ikke er regulert. Europower melder om flertall for å stoppe flere datasentre, men artikkelen kunne ikke leses."
+ },
+ {
+  "id": "S34",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen omtale av et Northern Data-prosjekt i Skien funnet."
+ },
+ {
+  "id": "S35",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "Aaktik Digital AS = tidligere navn på Aker Nscale AS (Narvik), nå Nscale",
+    "kilde_url": "https://github.com/tj437/Statnett-Kapasitetsreservasjoner/issues/16",
+    "kilde_dato": "2026-10-14",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Endringsloggen for Statnetts lister viser at flere saker fikk ny sluttkunde Nscale Norway AS, fra Aaktik Digital eller Aker Nscale. North Data lister Aaktik Digital og Aker Nscale på samme organisasjonsnummer (932524678)."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "Kan være nettsaken til Nscale Fauske (N008)",
+    "kilde_url": "https://github.com/tj437/Statnett-Kapasitetsreservasjoner/issues/16",
+    "kilde_dato": "2026-10-14",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Slutning ut fra samme aktør og nærhet til Salten-stasjonen; ikke bekreftet i noen kilde."
+   }
+  ],
+  "kommentar": "North Data-siden ble bare sett som søketreff, ikke lest. Bør bekreftes i Brreg på orgnr. 932524678."
+ },
+ {
+  "id": "S36",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen treff på Sky Consulting eller datasenter på Skaidi."
+ },
+ {
+  "id": "S48",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://www.nrk.no/vestfoldogtelemark/planlegg-gigantisk-datasenter-i-vinje-_-midt-i-tarjei-vesaas-land-1.15924736",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "NRK er nå lest: en nabo og arkitekt Sigrid Vesaas kritiserte størrelse, plassering og støy. Gjelder kommunens datasenterplan i Vinje, som raden allerede viser til."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "Udatert (trolig 2022): Statsforvalteren ba kommunen vurdere plasseringen på nytt av hensyn til natur av mulig nasjonal interesse, uten å fremme innsigelse",
+    "kilde_url": "https://www.vtb.no/nyhende/statsforvaltaren-meiner-planane-for-datasenteret-kan-oydelegge-ei-eng-av-nasjonal-interesse-men-fremjar-ikkje-motsegn/401391",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "At det ikke ble innsigelse, bygger på tittelen i Vest-Telemark blad. Kritikken står også i NRK-saken."
+   },
+   {
+    "felt": "sted",
+    "ny_verdi": "Vesaastippen ved Vinje kraftverk/trafostasjon; bygg ca. 15 000 m², ca. 20 m høyt",
+    "kilde_url": "https://www.nrk.no/vestfoldogtelemark/planlegg-gigantisk-datasenter-i-vinje-_-midt-i-tarjei-vesaas-land-1.15924736",
+    "kilde_dato": "",
+    "sikkerhet": "mulig",
+    "begrunnelse": "NRK oppgir størrelse og nærhet til trafo. Navnet Vesaastippen kommer fra kommunens planprogram (2021-05-25), som bare er sett som søketreff."
+   }
+  ],
+  "konflikt_periode": "2022–2022",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Det er ikke bekreftet at Bifrost Edges 99 MW gjelder samme tomt som kommunens plan. VTB har en egen datasentertidslinje (vinje-ei-datasentertidsline/650339) som bør leses manuelt. Finansavisen melder 2026-12-20 at Bifrost Edge har hentet 200 mill. kr (bare tittel sett)."
+ },
+ {
+  "id": "S49",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ravn&co er ikke identifisert, og det er ikke funnet noen plan ved Hinnøy."
+ },
+ {
+  "id": "T01",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "annet",
+    "ny_verdi": "2026-10-01: Porsanger kommune har pekt ut fire mulige datasentertomter etter henvendelse fra Filipstad AS (Rolf Garmann Sirevaag)",
+    "kilde_url": "https://www.sagat.no/porsanger-foreslar-fire-omrader/19.59741",
+    "kilde_dato": "2026-10-01",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Første kjente datasentersak i kommunen. Bare ingressen kunne leses."
+   }
+  ],
+  "kommentar": "Henvendelsen kom høsten 2026 (Ságat 2026-09-04), mens de 600 MW sto i kø allerede i mai 2025. Aktøren bak køsaken er derfor fortsatt ukjent. E24 har en sak om 357 brev til kommuner om datasentertomt, trolig fra samme selskap."
+ },
+ {
+  "id": "T02",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://www.setesdolen.no/nytt/n/GPapXq/seier-prinsipielt-nei-til-datasenter",
+    "kilde_dato": "2026-12-11",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Spørsmålet om datasenter splitter kommunestyret i Valle; Gunvor Åkre (Ap) sier nei."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2026-12: uenighet i kommunestyret i Valle om prinsipielt ja eller nei til datasenter; flertallet ville ikke ta stilling nå",
+    "kilde_url": "https://www.setesdolen.no/nytt/n/GPapXq/seier-prinsipielt-nei-til-datasenter",
+    "kilde_dato": "2026-12-11",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Bare ingress og bildetekst kunne leses. Møtedato og stemmetall er ukjent."
+   },
+   {
+    "felt": "annet",
+    "ny_verdi": "2026-09: ordføreren i Valle skulle debattere et eventuelt datasenter med Motvind Norge",
+    "kilde_url": "https://www.setesdolen.no/nytt/n/7paxx4/skal-diskutere-eit-eventuelt-datasenter",
+    "kilde_dato": "2026-09-28",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Viser at saken er aktuell lokalt."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ja",
+  "antall_formelle_klager": 0,
+  "kommentar": "Aktør og tomt er fortsatt ukjent, og det er ikke bekreftet at debatten gjelder Statnett-saken på 140 MW. Møteprotokoll fra desember 2026 bør sjekkes."
+ },
+ {
+  "id": "T03",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen datasenterplan funnet i Øygarden. Vestnytt (2026-11-20) omtaler en datasenterkontrakt for en leverandør på Ågotnes, ikke et datasenter i kommunen."
+ },
+ {
+  "id": "X01",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "Asp Eiendom (forslagsstiller)",
+    "kilde_url": "https://www.sandnes.kommune.no/globalassets/tekniskeiendom/samfunnsutvikling/kommuneplan/kommuneplan-2027/dokumenter/rapport-naringsareal-kp-2027-2042-datert-16.02.26pdf.pdf",
+    "kilde_dato": "2026-02-16",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Kommunens næringsarealrapport. Raden manglet aktør. Opplysningen er hentet via automatisk sammendrag og bør kontrolleres i PDF-en."
+   },
+   {
+    "felt": "sted",
+    "ny_verdi": "Lysebotn, gnr./bnr. 222/8, ca. 54,5 daa; tre trinn, det første i eksisterende fjellhaller",
+    "kilde_url": "https://www.sandnes.kommune.no/globalassets/tekniskeiendom/samfunnsutvikling/kommuneplan/kommuneplan-2027/dokumenter/rapport-naringsareal-kp-2027-2042-datert-16.02.26pdf.pdf",
+    "kilde_dato": "2026-02-16",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Samme forbehold. Arealet på 54,5 daa går igjen i Statsforvalterens uttalelse."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-06-26: Statsforvalterens uttalelse til kommuneplanen (brevdato; raden har 2026-06-30)",
+    "kilde_url": "https://www.statsforvalteren.no/siteassets/fm-rogaland/dokument-fmro/plan--og-bygg/uttalelse---horing-og-offentlig-ettersyn---kommuneplan---sandnes---2024---2027---samfunnsdel-og-arealdel-sfro.pdf",
+    "kilde_dato": "2026-06-26",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Brevdatoen er lest i brevhodet. Radens dato kan være ekspedisjons- eller journaldato."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "Kommuneplanutvalget vedtok justert planforslag; tilleggshøring med frist 2027-01-17",
+    "kilde_url": "https://www.sandnes.kommune.no/artikkel/tilleggshoering-for-kommuneplanen",
+    "kilde_dato": "",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Neste steg i kommuneplanen. Siden nevner ikke Lysebotn, og vedtaksdatoen er ikke oppgitt."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "2025-10-03: Lyse var i dialog med en datasenteraktør om bruk av kraftstasjonshallen Lysebotn 1",
+    "kilde_url": "https://energiteknikk.net/2025/10/lyse-vurderer-datasenter-i-tradisjonsrik-kraftstasjonshall/",
+    "kilde_dato": "2025-10-03",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Trolig samme initiativ. Aktøren er ikke navngitt i den lesbare delen."
+   }
+  ],
+  "konflikt_periode": "2026–2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Det er ikke avklart om Fo41 fortsatt er med i det justerte planforslaget. Det bør sjekkes i tilleggshøringen. Siste del av Statsforvalterens brev ble ikke lest, så fravær av innsigelse er ikke etterprøvd."
+ },
+ {
+  "id": "X05",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "Fjordcore Ålesund AS (orgnr. 937372426), registrert 2026-03-18",
+    "kilde_url": "https://purehelp.no/company/NO/937372426",
+    "kilde_dato": "2026-03-18",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Presiserer selskapet. Samme adresse som Tafjord, Retirovegen 4."
+   }
+  ],
+  "kommentar": "Datacenternorway.no har prosjektet som «Planning», til forskjell fra Sjøholt som står som «Cancelled». Ingen byggesak eller plansak funnet for Grautneset."
+ },
+ {
+  "id": "X06",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2022-12-08: kommunestyret i Våler vedtok områderegulering for Gylderåsen",
+    "kilde_url": "https://www.valer.kommune.no/kommunen-var/prosjekter/store-datasenter",
+    "kilde_dato": "2022-12-08",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Eksakt vedtaksdato fra kommunen; raden har bare år."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2022: også Viken fylkeskommune og Vestby kommune hadde innsigelser; kommunens dokumentliste omtaler trukne innsigelser",
+    "kilde_url": "https://www.valer.kommune.no/kommunen-var/prosjekter/store-datasenter",
+    "kilde_dato": "2022-10-31",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Bygger på dokumenttitler på kommunens side; selve brevene er ikke lest. Datoen er Vestbys kommunestyrevedtak."
+   },
+   {
+    "felt": "annet",
+    "ny_verdi": "2026-09-18: Google sier at ingen utbygging er besluttet, selv om 480 MW er reservert",
+    "kilde_url": "https://www.tu.no/artikler/google-har-reservert-480-mw-i-ostfold/577274",
+    "kilde_dato": "2026-09-18",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Presiserer status for prosjektet."
+   }
+  ],
+  "konflikt_periode": "2019–2023",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 2,
+  "kommentar": "Moss Avis har flere debattinnlegg mot Google-planene, men de kunne ikke leses eller dateres. Vurder om pågående konflikt skal endres fra «nei»."
+ },
+ {
+  "id": "X08",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-11-24: planutvalget i Øvre Eiker vedtok planendring som uttrykkelig tillater datasenter i felt C3 og C4 i Fiskumparken; kunngjort 2026-12-04",
+    "kilde_url": "https://www.drm24.no/naeringsliv-politikk/apner-for-datasenter-utbygging-i-ovre-eiker/381248",
+    "kilde_dato": "2026-12-04",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Første kjente formelle steg i saken. Felt C4 svarer til selskapsnavnet i Statnett-køen."
+   },
+   {
+    "felt": "status_samlet",
+    "ny_verdi": "vedtatt (planendring)",
+    "kilde_url": "https://www.drm24.no/naeringsliv-politikk/apner-for-datasenter-utbygging-i-ovre-eiker/381248",
+    "kilde_dato": "2026-12-04",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Arealformålet er på plass, men det finnes ingen kjent byggesak, og 350 MW står bare i kø."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "Fiskumparken C4 AS; Vestaksen Eiendom (utvikler av næringsparken)",
+    "kilde_url": "https://www.drm24.no/naeringsliv-politikk/apner-for-datasenter-utbygging-i-ovre-eiker/381248",
+    "kilde_dato": "2026-12-04",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Raden manglet aktør. Kommunen oppgir ingen datasenteroperatør."
+   }
+  ],
+  "kommentar": "Kunngjort 2026-12-04, så en eventuell klage kan komme etter denne kjøringen. Sjekk igjen i januar."
+ },
+ {
+  "id": "A16",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Anlegget tilbys fortsatt i GlobalConnects tjenestebeskrivelse. Ingen endring funnet."
+ },
+ {
+  "id": "A17",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "merknad",
+    "ny_verdi": "Kan være samme anlegg som A28 (GC-FAB7, Fabrikkveien 7, 4033 Stavanger, på Forus)",
+    "kilde_url": "https://www.peeringdb.com/fac/8262",
+    "kilde_dato": "2025-09-26",
+    "sikkerhet": "mulig",
+    "begrunnelse": "GlobalConnect står nå som eier av FAB7. Raden for Forus har ingen gateadresse."
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "sted",
+    "ny_verdi": "Øvre Kråkenes 17, 5152 Bergen (Casperkollen)",
+    "kilde_url": "https://peeringdb.com/fac/1284",
+    "kilde_dato": "2026-11-21",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "PeeringDB-oppføringen er nylig oppdatert og stemmer med naboradar og Baxtel. Kokstadvegen 29 er trolig kontoradresse."
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen ny informasjon funnet."
+ },
+ {
+  "id": "A22",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen ny informasjon funnet."
+ },
+ {
+  "id": "A23",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "status_samlet",
+    "ny_verdi": "i drift",
+    "kilde_url": "https://www.webhuset.no/om-webhuset",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Selskapet oppgir Bergen som sekundær lokasjon i drift, med Oslo som hovedlokasjon. Siden er udatert."
+   }
+  ],
+  "kommentar": "Gateadressen er ikke bekreftet."
+ },
+ {
+  "id": "A25",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "Storespeed AS; Magnora ASA 75 % (avtale kunngjort 2025-10-06)",
+    "kilde_url": "https://kommunikasjon.ntb.no/ir-files/17847805/18674515/6465/Download%20announcement%20as%20PDF.pdf",
+    "kilde_dato": "2025-10-06",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Selskapets egen børsmelding. Raden har ikke eieren."
+   },
+   {
+    "felt": "mw",
+    "ny_verdi": "ca. 1 MW installert, mulig opptil 5 MW i dagens lokaler",
+    "kilde_url": "https://kommunikasjon.ntb.no/ir-files/17847805/18674515/6465/Download%20announcement%20as%20PDF.pdf",
+    "kilde_dato": "2025-10-06",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "5 MW svarer til Storespeeds sak i Statnett-køen ved Halden."
+   }
+  ],
+  "kommentar": "Storespeeds køsak på 5 MW ved Halden TRA er i dag ført på N079. Den hører trolig til denne raden."
+ },
+ {
+  "id": "A26",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "sted",
+    "ny_verdi": "Billingstadsletta 17, 1396 Billingstad",
+    "kilde_url": "https://www.ntcservices.no/data-center-norway/",
+    "kilde_dato": "2026-12-04",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Selskapets egen side. Er selskapets adresse og trolig også anleggets."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "NTC Services AS; kjøpt av Icon Capital",
+    "kilde_url": "https://www.ntcservices.no/data-center-norway/",
+    "kilde_dato": "2026-01-26",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Bygger bare på en nyhetsoverskrift på selskapets nettsted."
+   }
+  ]
+ },
+ {
+  "id": "A27",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "status_samlet",
+    "ny_verdi": "i drift",
+    "kilde_url": "https://netpower.no/en/how-we-are-organised/",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Selskapet beskriver eget datasenter i drift på adressen. Siden er udatert."
+   },
+   {
+    "felt": "aktor",
+    "ny_verdi": "Netpower IT Solutions AS (tidl. Netpower Datacenter AS, orgnr. 982375681)",
+    "kilde_url": "https://netpower.no/en/how-we-are-organised/",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Selskapet oppgir hvilket konsernselskap som driver senteret. Tidligere navn framgår av registertreff."
+   }
+  ]
+ },
+ {
+  "id": "A28",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "GlobalConnect (tidl. Xfiber); anlegget heter nå GC-FAB7 Stavanger",
+    "kilde_url": "https://www.peeringdb.com/fac/8262",
+    "kilde_dato": "2025-09-26",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "PeeringDB fører anlegget under GlobalConnect Group; GlobalConnect har også en nyhetssak med tittelen «Xfiber døpes om til GlobalConnect»."
+   }
+  ],
+  "kommentar": "Sjekk mot A17 for mulig duplikat."
+ },
+ {
+  "id": "A32",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Selskapets kontaktside bekrefter adressen, men omtaler bare IT-drift og support, ikke datasenter. Det er tvilsomt om dette er et eget anlegg."
+ },
+ {
+  "id": "A34",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen ny informasjon funnet."
+ },
+ {
+  "id": "A35",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "status_samlet",
+    "ny_verdi": "nedlagt (anslått)",
+    "kilde_url": "https://baxtel.com/data-center/fujitsu-oslo",
+    "kilde_dato": "",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Baxtel fører anlegget som permanent stengt og sier at Fujitsu ikke lenger har norsk selskap. Dato er ikke oppgitt."
+   }
+  ],
+  "kommentar": "PeeringDB har fortsatt oppføringen (oppdatert 2025-09-26). Bør avklares i Brreg."
+ },
+ {
+  "id": "A37",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen nyere kilde om UiOs maskinrom funnet."
+ },
+ {
+  "id": "A38",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "merknad",
+    "ny_verdi": "Høyteknologisenteret, Thormøhlens gate 55, er fortsatt nettknutepunkt (BIX Bergen) med AVUR og Iver tilknyttet",
+    "kilde_url": "https://www.peeringdb.com/fac/3894",
+    "kilde_dato": "2025-09-26",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Tyder på at maskinrommet er i bruk etter at Hexagon ble avviklet."
+   }
+  ]
+ },
+ {
+  "id": "A45",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Sør-Varanger Avis har tittelen «Omstridte datasentre etablert i Kirkenes: Kryptoutvinning skal varme opp Nothing Hill», men artikkelen kunne ikke leses. Den styrker Kirkenes-koblingen, men Nothing Hill kan være varmemottaker og ikke operatør (jf. N019). Ingen endring foreslås."
+ },
+ {
+  "id": "A48",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "Kleri Group AS (tidl. Iteam)",
+    "kilde_url": "https://www.datacenternorway.no/companies/kleri-group-as/",
+    "kilde_dato": "2026-12-14",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Tidligere navn kan hjelpe med å finne anlegget; samme orgnr. 923456317."
+   }
+  ],
+  "kommentar": "Kleri skriver at egen sky driftes i «vårt datasenter», men oppgir ikke sted."
+ },
+ {
+  "id": "A52",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen adresse funnet for Evinys datasentre i Bergen."
+ },
+ {
+  "id": "A55",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "aktor",
+    "ny_verdi": "Datacity AS, heleid av Digitalia AS",
+    "kilde_url": "https://www.datacity.no/",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Eier oppgis på selskapets egen side. Siden er udatert."
+   }
+  ]
+ },
+ {
+  "id": "A56",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "merknad",
+    "ny_verdi": "Eier ved kjøpet av KeyNet i januar 2021: Kistefos 73,5 %. Selskapet oppgir privat sky fra eget datasenter siden 2008",
+    "kilde_url": "https://bitpro.no/keynet-blir-bitpro/",
+    "kilde_dato": "2021-01-06",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Selskapets pressemelding. Eierandelen kan være endret siden."
+   }
+  ],
+  "kommentar": "Sted er fortsatt ikke funnet."
+ },
+ {
+  "id": "A58",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Fortsatt ingen kilde som knytter Akvatechnic til et datasenter."
+ },
+ {
+  "id": "A61",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen adresse funnet. Samarbeidet med Skygard gjelder Vestland, blant annet Simadalen (N054)."
+ },
+ {
+  "id": "D22",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-12-15: innspillsfrist for varslet detaljregulering av nytt datasenter i Rjukan næringspark; kommunen krever konsekvensutredning, men ikke planprogram",
+    "kilde_url": "https://naeringsnytt.com/nytt-datasenter-planlegges-i-rjukan-naeringspark-innspillsfrist-15-desember/",
+    "kilde_dato": "2026-12-09",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Utfyller varselet fra november, som allerede står i raden."
+   }
+  ],
+  "kommentar": "Nytt datasenter fra Green Mountain Holdings. Vurder egen rad for utvidelsen, siden D22 er ført som etablert."
+ },
+ {
+  "id": "D25",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "status_samlet",
+    "ny_verdi": "konsesjon gitt, ikke i drift per 2024-11-25 (frist for idriftsettelse 2028-04-26)",
+    "kilde_url": "https://www.nve.no/konsesjon/konsesjonssaker/konsesjonssak?type=A-1&id=20512",
+    "kilde_dato": "2024-11-25",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "NVE utsatte fristen for idriftsettelse, så «i drift» kan ikke støttes. Nyere driftsstatus er ikke funnet."
+   },
+   {
+    "felt": "kategori",
+    "ny_verdi": "Prospektiv",
+    "kilde_url": "https://www.nve.no/konsesjon/konsesjonssaker/konsesjonssak?type=A-1&id=20512",
+    "kilde_dato": "2024-11-25",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Følger av at anlegget ikke var satt i drift."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2022-04-26: NVE ga Exakraft anleggskonsesjon (transformator 3,2 MVA og ca. 250 m jordkabel, 23 kV)",
+    "kilde_url": "https://webfileservice.nve.no/API/PublishedFiles/Download/3fc10ace-ffc4-411a-8e7a-fe89d12248a7/202105306/3427342",
+    "kilde_dato": "2022-04-26",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Opprinnelig konsesjon manglet i raden. Viser et lite anlegg, høyst ca. 3 MW."
+   }
+  ]
+ },
+ {
+  "id": "D34",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen omtale av NGB AS eller datasenteret i Ullensaker funnet utover NVE-saken."
+ }
+]
