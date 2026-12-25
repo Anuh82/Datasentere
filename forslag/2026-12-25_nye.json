@@ -1,0 +1,63 @@
+[
+ {
+  "navn": "Kvina Datapark",
+  "kommune": "Kvinesdal",
+  "aktor": "Kvina Datapark AS; avtalepart ikke navngitt",
+  "beskrivelse": "Oppfølging: Lister24 skriver at avtalen er inngått med det som skal være Nordens største datasenteraktør. Navnet er ikke funnet offentliggjort.",
+  "kilde_url": "https://www.lister24.no/nyheter/n/rralRl/inngaar-avtale-med-stor-datasenteraktoer",
+  "dato": "2026-09-21",
+  "sikkerhet": "sannsynlig",
+  "mulig_samme_som": "",
+  "kommentar": "Først meldt 2026-12-23."
+ },
+ {
+  "navn": "Granby, Trøndelag Næringspark (Selbu)",
+  "kommune": "Selbu",
+  "aktor": "Cloudberry Clean Energy ASA og Winn Eiendom AS",
+  "beskrivelse": "Oppfølging: Cloudberry oppgir at detaljregulering er på plass og at søknad om nettilknytning er sendt. Over 200 MW brutto, over 100 MW netto for Cloudberry.",
+  "kilde_url": "https://www.cloudberry.no/assets/261104-Cloudberry-Clean-Energy-ASA-Q3-2026-report.pdf",
+  "dato": "2026-11-04",
+  "sikkerhet": "sikker",
+  "mulig_samme_som": "",
+  "kommentar": "Først meldt 2026-12-24. Dato er hentet fra filnavnet."
+ },
+ {
+  "navn": "Nordkjosbotn Sør",
+  "kommune": "Balsfjord",
+  "aktor": "ikke navngitt i plandokumentene",
+  "beskrivelse": "Oppfølging: Forslaget til områderegulering (plan 202304) har et eget punkt om datasenter i industriområdet i sør, med krav om detaljregulering. Fylkeskommunen hadde mottatt dispensasjonssøknad om areal til datasenter.",
+  "kilde_url": "https://www.tromsfylke.no/_f/p1/i913db638-7457-4c0a-97ca-14aa0be9fb84/referat-regionalt-planforum-28082025-sak-4.pdf",
+  "dato": "2025-08-28",
+  "sikkerhet": "sikker",
+  "mulig_samme_som": "S03",
+  "andre_kilder": [
+   "https://www.tromsfylke.no/_f/p1/idc86959c-d430-42bd-9c66-2c94bf26968c/planbeskrivelse-omraderegulering-nordkjosbotn-pid202304-12082025-1.pdf"
+  ],
+  "kommentar": "Først meldt 2026-12-23. Referatet nevner et vedtak som Statsforvalteren har opphevet, men samme punkt gjelder også ambulansestasjonen. Ikke kod konfliktnivå 3 før det er avklart hvilken sak vedtaket gjaldt."
+ },
+ {
+  "navn": "Terøya, Florø",
+  "kommune": "Kinn",
+  "aktor": "ukjent",
+  "beskrivelse": "Oppfølging: To saker i Firdaposten er funnet: kommunen ville ikke vurdere planene, og administrasjonen hadde ikke myndighet til å si nei. Artiklene kan ikke hentes; dato og utfall er fortsatt ukjent.",
+  "kilde_url": "https://www.firdaposten.no/administrasjonen-har-ikkje-mynde-til-a-seie-nei-til-datasenter-pa-teroya/s/5-16-859285",
+  "dato": "",
+  "sikkerhet": "sannsynlig",
+  "mulig_samme_som": "",
+  "andre_kilder": [
+   "https://www.firdaposten.no/kommunen-vil-ikkje-vurdere-planane-om-datasenter-pa-teroya/s/5-16-856194"
+  ],
+  "kommentar": "Først meldt 2026-12-24."
+ },
+ {
+  "navn": "Kommunal tomt til mulig datasenter (Jarlsberg Avis)",
+  "kommune": "ukjent; avisa holder til i Holmestrand",
+  "aktor": "ukjent",
+  "beskrivelse": "Avistittel om noen som leter etter en kommunal tomt til mulig datasenter, med behov for store arealer og mye strøm. Artikkelen kan ikke hentes.",
+  "kilde_url": "https://www.jarlsbergavis.no/pa-jakt-etter-en-kommunal-tomt-til-mulig-datasenter-behov-for-store-arealer-og-mye-strom/s/80-26-338",
+  "dato": "",
+  "sikkerhet": "mulig",
+  "mulig_samme_som": "",
+  "kommentar": "Ny. Bare tittelen er lest. Må leses manuelt for å fastslå kommune og aktør."
+ }
+]

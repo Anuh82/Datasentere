@@ -1,0 +1,285 @@
+[
+ {
+  "id": "E09",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen spor av selskapet eller et anlegg i tre søk. Jarlsberg Avis har en udatert sak om leting etter kommunal tomt til datasenter, men den kunne ikke leses (se _nye). Vurder om raden skal utgå."
+ },
+ {
+  "id": "N005",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-08-17 (meldt): Terje Halsan AS søkte Meløy kommune om dispensasjon for å fortøye et flytende brakkehotell i Glomfjord. Gjelder innkvartering, ikke selve datasenteret.",
+    "kilde_url": "https://www.kulingen.no/nyheter/n/6qVwB3/vil-fortoeye-gigantisk-brakkehotell-i-glomfjord-straks-i-maal",
+    "kilde_dato": "2026-08-17",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Bare ingressen er lest, og den nevner ikke Nscale. Koblingen bygger på TU 2026-10-23. Utfallet er ikke sett."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-10-23 (meldt): Nscales flytende brakkehotell får slippe avløpsvann rett i sjøen",
+    "kilde_url": "https://www.tu.no/it/flytende-nscale-brakke-far-slippe-ut-avlopsvann-rett-i-sjoen/7148059",
+    "kilde_dato": "2026-10-23",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Tittel og ingress. Myndighet og vedtaksdato er bak betalingsmur."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "Per 2026-11-05 arbeidet flere hundre med å ferdigstille datasenteret; én kilde oppgir fire måneders forsinkelse (Bloomberg/DCD: seks).",
+    "kilde_url": "https://www.kulingen.no/nyheter/n/mKoGv4/forsinkelser-milliardgjeld-og-boersdroem-dette-er-situasjonen-for-nscale-i-glomfjord",
+    "kilde_dato": "2026-11-05",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Avvikende tall for forsinkelsen; raden har bare seks måneder."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "Nscale har spurt Meløy kommune om å få kjøpe boliger, helst i Glomfjord. Ikke avklart.",
+    "kilde_url": "https://www.kulingen.no/nyheter/n/qOA6z0/nscale-har-bedt-meloey-om-svar-er-saerlig-interessert-i-boliger-i-glomfjord",
+    "kilde_dato": "2026-12-07",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Viser lokale virkninger av utbyggingen."
+   }
+  ],
+  "kommentar": "Forslagene gjelder trolig først og fremst utvidelsen (N006). Ingen naboklager eller lokal motstand funnet. Raset hos Nscale i desember 2026 skjedde i West Virginia, ikke i Norge."
+ },
+ {
+  "id": "N019",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=98097",
+    "kilde_dato": "2024-10-07",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Stortingsspørsmål fra Rødt om kryptosentre i Finnmark nevner to anlegg i Kirkenes i hel eller delvis drift. De er ikke navngitt, men passer med raden. Sør-Varanger Avis kaller datasentrene omstridte i en tittel."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2024-10-07: skriftlig spørsmål i Stortinget om kryptodatasentre i Kirkenes; besvart 2024-10-14 (regjeringen vil begrense kryptoutvinning og utreder forbud)",
+    "kilde_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=98097",
+    "kilde_dato": "2024-10-14",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Offentlig dokument."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "Udatert: Sør-Varanger Avis omtaler anleggene som omstridte",
+    "kilde_url": "https://www.sva.no/omstridte-datasentre-etablert-i-kirkenes-kryptoutvinning-skal-varme-opp-nothing-hill/s/5-145-142445",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Bare tittelen er sett; siden kan ikke hentes."
+   },
+   {
+    "felt": "sted",
+    "ny_verdi": "Havneveien 5, Kirkenes, og tidligere lokomotivhall ved Sydvaranger",
+    "kilde_url": "https://baxtel.com/data-center/zoi0ww",
+    "kilde_dato": "2026-12-17",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Presis adresse. Dato er Baxtel-kopiens dato."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2024-03 full drift i Havneveien; 2024-07 full drift i lokomotivhallen",
+    "kilde_url": "https://baxtel.com/data-center/j2ika6",
+    "kilde_dato": "2026-12-18",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Bare Baxtel. Oppgir Hamus Hosting som utvikler og driver."
+   }
+  ],
+  "konflikt_periode": "2024–2024",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Stortingsspørsmålet nevner også et planlagt tredje kryptosenter i det gamle sykehuset i Kirkenes, Nothing Hill (High North Development Group). Det støtter at A45 Nothing Hill DC ligger i Kirkenes, ikke Oslo. BlockGems står ikke i Nkom-listen 2026-12-25."
+ },
+ {
+  "id": "N022",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "sted",
+    "ny_verdi": "Moen 8, 9161 Burfjord (selskapets adresse)",
+    "kilde_url": "https://www.northdata.com/Currency%20Edge%20AS,%20Burfjord/BR%20933453898",
+    "kilde_dato": "2025-12-31",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Forretningsadresse fra aggregator; anlegget kan ligge et annet sted. Dato er siste regnskap."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "Fortsatt i Nkom-listen 2026-12-25; 100 % av forbruket går til kryptoutvinning (orgnr. 933453898)",
+    "kilde_url": "https://nkom.no/datasenter/oversikt?sort=Firmanavn&dir=ASC&page=0",
+    "kilde_dato": "2026-12-25",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Offentlig register."
+   }
+  ],
+  "kommentar": "Ingen lokal omtale, støysak eller formelle steg funnet."
+ },
+ {
+  "id": "N023",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "sted",
+    "ny_verdi": "Selskapets adresse er Kvaløyvegen 168, 9013 Tromsø, ikke Tromsdalen",
+    "kilde_url": "https://virksomhet.brreg.no/en/oppslag/enheter/933436012",
+    "kilde_dato": "2026-10-18",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Brreg-kopi. Gjelder forretningsadressen; anleggets plassering er ikke bekreftet."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "Næringskode 35.300 (damp- og varmtvannsforsyning). Nkom 2026-12-25: 100 % av forbruket går til kryptoutvinning (orgnr. 933436012)",
+    "kilde_url": "https://nkom.no/datasenter/oversikt?sort=Firmanavn&dir=ASC&page=0",
+    "kilde_dato": "2026-12-25",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Nkom for krypto, Brreg for næringskode."
+   }
+  ],
+  "kommentar": "Ingen lokal omtale eller formelle steg funnet."
+ },
+ {
+  "id": "N024",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "annet",
+    "ny_verdi": "kommune: Målselv (ikke Bardu)",
+    "kilde_url": "https://en.wikipedia.org/wiki/Bardufoss",
+    "kilde_dato": "",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Tettstedet Bardufoss ligger i Målselv. Gjelder så sant Baxtels stedsangivelse stemmer; kartkunnskap, Wikipedia-siden er ikke åpnet."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "Arctic Flux AS har orgnr. 935798973 og er oppført på Skoppum hos Proff",
+    "kilde_url": "https://www.proff.no/selskap/arctic-flux-as/-/-/935798973",
+    "kilde_dato": "",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Bare tittelen på søketreffet er lest."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "Ikke funnet i Nkoms operatørliste 2026-12-25",
+    "kilde_url": "https://nkom.no/datasenter/oversikt?sort=Firmanavn&dir=ASC&page=0",
+    "kilde_dato": "2026-12-25",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Raden viser til Nkoms CSV; bør kontrolleres mot den."
+   }
+  ],
+  "kommentar": "Driften er fortsatt bare kjent fra Baxtel (0,5 MW)."
+ },
+ {
+  "id": "N041",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Ingen nyere opplysninger om DS1 eller driftsstatus. Stillingsannonser fra Helse Nord IKT i 2026 oppgir ikke sted for datasentre. Et UNN-dokument om IKT-konsept (2022) kunne ikke hentes."
+ },
+ {
+  "id": "N055",
+  "sokt": true,
+  "ny_info": false,
+  "forslag": [],
+  "kommentar": "Selskapet er aktivt uten registrert konkurs (aggregator, oktober 2026), og Baxtel oppgir anlegget i drift. Ingen formelle steg eller konflikt funnet."
+ },
+ {
+  "id": "N057",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "sted",
+    "ny_verdi": "Selskapets adresse er Gullstølsstien 258, 5153 Bønes; Baxtel oppgir Hardangervegen 72 for hallen",
+    "kilde_url": "https://virksomhet.brreg.no/en/oppslag/enheter/989766872",
+    "kilde_dato": "2026-10-08",
+    "sikkerhet": "sannsynlig",
+    "begrunnelse": "Datacentermap bruker Bønes-adressen for anlegget. Kildene spriker, så hallens plassering bør regnes som ubekreftet."
+   }
+  ],
+  "kommentar": "Fortsatt i Nkom-listen 2026-12-25, uten krypto. Ingen konflikt funnet."
+ },
+ {
+  "id": "N065",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2025-10-24: søknaden om utslippstillatelse lagt ut på høring, frist 2025-11-28",
+    "kilde_url": "https://www.statsforvalteren.no/contentassets/48b79422c72a43d196b96a31095d9435/vedtak-om-tillatelse-etter-forurensningsloven---industri---stavanger---green-mountain-as---forbrenningsanlegg-forurensningsforsk.pdf",
+    "kilde_dato": "2026-03-31",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Framgår av vedtaket."
+   },
+   {
+    "felt": "formelle_steg",
+    "ny_verdi": "2026-03-31: Statsforvalteren i Rogaland ga ny utslippstillatelse (sak 2025/13475): støy, kjølevann til Mastrafjorden og nødstrømsaggregater; testkjøring bare hverdager 07–19",
+    "kilde_url": "https://www.statsforvalteren.no/contentassets/48b79422c72a43d196b96a31095d9435/vedtak-om-tillatelse-etter-forurensningsloven---industri---stavanger---green-mountain-as---forbrenningsanlegg-forurensningsforsk.pdf",
+    "kilde_dato": "2026-03-31",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Raden nevner tillatelsen uten vedtaksdato og innhold."
+   },
+   {
+    "felt": "klager_og_konflikt",
+    "ny_verdi": "2025-11: Stavanger kommune (støy, dieseltank, ras, stormflo) og Sør-Norges Fiskarlag (utfylling og livet i sjøen) hadde merknader i høringen. Kjølevannsutredning ble et vilkår.",
+    "kilde_url": "https://www.statsforvalteren.no/contentassets/48b79422c72a43d196b96a31095d9435/vedtak-om-tillatelse-etter-forurensningsloven---industri---stavanger---green-mountain-as---forbrenningsanlegg-forurensningsforsk.pdf",
+    "kilde_dato": "2026-03-31",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Høringsuttalelsene er gjengitt i vedtaket."
+   },
+   {
+    "felt": "konfliktnivå",
+    "ny_verdi": "1 Kritikk, motstand eller politisk friksjon",
+    "kilde_url": "https://www.statsforvalteren.no/contentassets/48b79422c72a43d196b96a31095d9435/vedtak-om-tillatelse-etter-forurensningsloven---industri---stavanger---green-mountain-as---forbrenningsanlegg-forurensningsforsk.pdf",
+    "kilde_dato": "2026-03-31",
+    "sikkerhet": "mulig",
+    "begrunnelse": "Skjønn: kritiske høringsmerknader, men ingen klage, innsigelse eller organisert motstand funnet. Kan også holdes på 0."
+   }
+  ],
+  "konflikt_periode": "2025–2026",
+  "konflikt_pagaende": "ukjent",
+  "antall_formelle_klager": 0,
+  "kommentar": "Støyrapporten fant ingen naboer over anbefalt grense ved testing; strømbrudd er ikke vurdert. Det er ikke funnet om vedtaket ble påklaget. Frister: program for kjølevannsutredning 2026-08-01, tilstandsrapport 2026-09-01."
+ },
+ {
+  "id": "N066",
+  "sokt": true,
+  "ny_info": true,
+  "forslag": [
+   {
+    "felt": "mw",
+    "ny_verdi": "8 MW IT kontraktert per 2026-06-30 (K11 5, M12 3); ytterligere 6 MW ved K11 fra 3. kvartal 2027",
+    "kilde_url": "https://cdn.prod.website-files.com/662f5637963f1693e3306556/6a957cb1b120ee180506d043_Asp%20Data%20Center%20AS%20Financial%20statement%202Q%202026.pdf",
+    "kilde_dato": "2026-08-31",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Selskapets rapport for 2. kvartal 2026. MW-feltet er tomt."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "M12 i drift fra 2026-03-06 (3 MW til KI-kunde); fase 2 startet 2026-06-22",
+    "kilde_url": "https://cdn.prod.website-files.com/662f5637963f1693e3306556/6a957cb1b120ee180506d043_Asp%20Data%20Center%20AS%20Financial%20statement%202Q%202026.pdf",
+    "kilde_dato": "2026-08-31",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Presis driftsdato. MW for fase 2 er ikke oppgitt."
+   },
+   {
+    "felt": "merknad",
+    "ny_verdi": "2026-09-11: hentet 1,6 mrd. kr i obligasjoner, i hovedsak til K11 og refinansiering av 685 mill. kr",
+    "kilde_url": "https://aspdatacenter.no/news/asp-data-center-raises-nok-1-6bn-in-bond-capital-to-support-growth",
+    "kilde_dato": "2026-09-11",
+    "sikkerhet": "sikker",
+    "begrunnelse": "Selskapet og DCD (2026-09-18)."
+   }
+  ],
+  "kommentar": "Avtalen om 6 MW er datert 2026-08-21 i rapporten; raden oppgir 2026-08-26. Datacentermap oppgir 18,5 MW for K11, uten forklaring. Ingen formelle steg eller konflikt funnet."
+ }
+]
