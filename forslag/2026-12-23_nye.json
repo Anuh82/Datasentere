@@ -2,12 +2,23 @@
  {
   "navn": "Kvina Datapark",
   "kommune": "Kvinesdal",
-  "aktor": "Kvina Datapark AS (Åge Breimoen, Tore Knapskog, Eilif Sandvand Galdal); ikke navngitt nordisk datasenteraktør",
-  "beskrivelse": "Signert avtale med stor datasenteraktør; investering inntil 20 mrd. kr og ca. 150 faste arbeidsplasser. Kontakten med kommunen er gjenopptatt.",
+  "aktor": "Kvina Data Park AS (org.nr. 926062247; tidl. Kvina Energy Park AS); Tore Knapskog, Åge Breimoen, Eilif Sandvand Galdal. Avtalepart ikke navngitt",
+  "beskrivelse": "Planlagt datasenter, inntil 20 mrd. kr og ca. 150 arbeidsplasser. Avløste planer om hydrogenfabrikk på samme sted. Står i Statnett-kø ifølge Avisen Agder.",
   "kilde_url": "https://apress.no/signert-ny-avtale-om-datasenter-i-kvinesdal/",
   "dato": "2026-09-18",
   "sikkerhet": "sikker",
-  "mulig_samme_som": ""
+  "mulig_samme_som": "",
+  "sted": "Uavklart: ved Hestesprangvannet (Avisen Agder) eller Øye (leserinnlegg i Lister24)",
+  "mw": "inntil 150 (mulig; bare leserinnlegg)",
+  "konfliktnivå_forslag": "1 Kritikk, motstand eller politisk friksjon (sannsynlig; avisdebatt høsten 2026)",
+  "andre_kilder": [
+   "https://www.proff.no/aksjon%C3%A6rer/bedrift/kvina-energy-park-as/926062247",
+   "https://www.nrk.no/sorlandet/ny-avtale-om-datasenter-i-kvinesdal-1.18028713",
+   "https://www.avisenagder.no/litt-tidlig-a-si-hvordan-dette-rammer-oss/s/80-99-23529",
+   "https://www.lister24.no/meninger/leserinnlegg/n/Qgo8gJ/naar-kraftregnestykket-i-kvinesdal-ikke-gaar-opp",
+   "https://www.lister24.no/meninger/leserinnlegg/n/qyLe1z/naar-petroleumsingenioerer-ikke-kan-regne-kan-det-bli-fatalt"
+  ],
+  "kommentar": "Oppdatert 2026-12-25. Egen sak; ikke slå sammen med S16/S17 (Arcem, Øye) før tomtene er sjekket. NRK-lenken i S16 gjelder Kvina Datapark og bør flyttes. Avklar: tomt, MW, avtalepart (skulle offentliggjøres 2026-10-16), Statnett-kø (ikke funnet i arbeidsbokas tabeller; kan stå som hydrogen eller under annet navn), dato for navneskiftet (juni 2026 er ubekreftet). Knapskog utviklet også tomten i D07."
  },
  {
   "navn": "Flytende datasenter i Fedafjorden",

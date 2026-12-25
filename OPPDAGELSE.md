@@ -8,6 +8,8 @@ Datasentre og datasenterplaner i Norge: egne bygg eller anlegg på minst ca. 1 M
 ## Før du søker
 Les arkene `prosjekter` (kolonnene id, navn, kommune, sted, aktor, statnett) i nyeste `Datasenterutbygginger_Norge_vNN.xlsx`, slik at du kan sjekke hvert funn mot alle rader (navn, sted, kommune og aktør; samme tomt kan ha flere selskapsnavn).
 
+Sjekk også funn mot tidligere `forslag/*_nye.json` og `forslag/*_oppdagelse.json`. Søk i tillegg på «energipark», «hydrogen» og «kraftkrevende industri», og på tidligere selskapsnavn.
+
 ## Kilder (gå gjennom alle, budsjett ca. 140 søk)
 1. **Statnett**: tabeller over reservert kapasitet, kø og tilbaketrukne saker for forbruk (statnett.no). Se etter kunder/stasjoner som ikke finnes i `statnett`-kolonnen.
 2. **NVE**: konsesjonssaker med «datasenter» i navn eller beskrivelse (nve.no/konsesjon). Nye saker siden forrige måned.

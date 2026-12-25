@@ -50,3 +50,5 @@ En liste med én post per sak i bolken:
 
 ## Mulige nye saker
 Legg datasenterprosjekter i Norge som ikke finnes i arbeidsboka (sjekk navn, sted og aktør mot alle rader) i `forslag/<dato>_nye.json` med navn, kommune, aktør, kort beskrivelse, kilde_url, dato og sikkerhet.
+
+Les også tidligere `forslag/*_nye.json` og `forslag/*_oppdagelse.json`. Ikke meld samme sak som ny på nytt. Er det søkebudsjett igjen etter bolken, følg opp kandidater som ikke står i arbeidsboka (1–3 søk hver), og skriv ny informasjon i dagens `_nye.json` under samme navn.
